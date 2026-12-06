@@ -7,7 +7,7 @@ local Lucide = {}
 local IS_GETCUSTOMASSET_BROKEN = false
 local VERSION = "2026-11-01T04:40:16.702017403+00:00"
 local FOLDER = "MTwinHub/icons"
-local SHEETS = "https://raw.githubusercontent.com/mammot41038-beep/MTwin-UI/main/icons/"
+local SHEETS = "https://mtwin-loader.mammot41038.workers.dev/icons/"
 -- Each icon version gets its own file names: Roblox keeps showing the picture it first loaded for a
 -- path, so a new sheet saved under an old name kept the old pictures (every icon looked wrong)
 local TAG = (VERSION:gsub("%D", "")):sub(1, 14)
