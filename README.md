@@ -14,5 +14,5 @@ Customers run:
 
 ```lua
 script_key = "KEY"
-loadstring(game:HttpGet("https://raw.githubusercontent.com/mammot41038-beep/MTwin-UI/main/loader.lua"))()
+loadstring(game:HttpGet("https://mtwin-loader.mammot41038.workers.dev/loader.lua"))()
 ```

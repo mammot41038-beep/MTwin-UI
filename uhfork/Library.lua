@@ -2912,7 +2912,7 @@ local OnlineFetchIcons, OnlineIcons = pcall(function()
     local Source
 
     pcall(function()
-        Source = game:HttpGet("https://raw.githubusercontent.com/mammot41038-beep/MTwin-UI/main/icons/lucide.lua")
+        Source = game:HttpGet("https://mtwin-loader.mammot41038.workers.dev/icons/lucide.lua")
     end)
 
     if type(Source) ~= "string" or not Source:find("GetAsset", 1, true) then
